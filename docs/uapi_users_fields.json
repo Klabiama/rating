@@ -1,27 +1,27 @@
 [
     {
-        "name": "Логин",
         "code": "user",
+        "name": "Логин",
         "required": "yes",
         "checked": "yes"
     },
     {
-        "name": "Email адрес",
-        "code": "email",
+        "required": "yes",
         "checked": "yes",
-        "required": "yes"
+        "code": "email",
+        "name": "Email адрес"
     },
     {
-        "name": "Полное имя",
-        "code": "full_name",
         "required": "yes",
-        "checked": "yes"
+        "checked": "yes",
+        "code": "full_name",
+        "name": "Полное имя"
     },
     {
-        "code": "home_page",
-        "name": "Ссылка на персонажа (worldofwarcraft.blizzard.com)",
         "required": "no",
-        "checked": "yes"
+        "checked": "yes",
+        "code": "home_page",
+        "name": "Ссылка на персонажа (worldofwarcraft.blizzard.com)"
     },
     {
         "name": "Дата рождения",
@@ -30,10 +30,10 @@
         "required": "no"
     },
     {
-        "name": "BattleTag",
-        "code": "icq",
+        "required": "no",
         "checked": "yes",
-        "required": "no"
+        "code": "icq",
+        "name": "BattleTag"
     },
     {
         "name": "Jabber-идентификатор",
@@ -42,16 +42,16 @@
         "required": "no"
     },
     {
-        "checked": "yes",
-        "required": "no",
         "name": "Персонаж в игре (имя-сервер)",
-        "code": "skype"
+        "code": "skype",
+        "checked": "yes",
+        "required": "no"
     },
     {
-        "required": "no",
-        "checked": "no",
         "name": "Yahoo-идентификатор",
-        "code": "yahoo"
+        "code": "yahoo",
+        "checked": "no",
+        "required": "no"
     },
     {
         "name": "Telegram",
@@ -60,93 +60,93 @@
         "required": "no"
     },
     {
-        "required": "no",
-        "checked": "no",
         "code": "whatsapp",
-        "name": "WhatsApp"
+        "name": "WhatsApp",
+        "required": "no",
+        "checked": "no"
     },
     {
         "code": "viber",
         "name": "Viber",
-        "checked": "no",
-        "required": "no"
+        "required": "no",
+        "checked": "no"
     },
     {
         "required": "no",
         "checked": "yes",
-        "name": "Discord",
-        "code": "discord"
+        "code": "discord",
+        "name": "Discord"
     },
     {
-        "name": "Instagram",
-        "code": "instagram",
+        "required": "no",
         "checked": "no",
-        "required": "no"
+        "code": "instagram",
+        "name": "Instagram"
     },
     {
         "name": "Facebook",
         "code": "fb",
-        "required": "no",
-        "checked": "no"
-    },
-    {
-        "required": "no",
-        "checked": "no",
-        "name": "Страна",
-        "code": "country"
-    },
-    {
-        "name": "Штат",
-        "code": "state",
         "checked": "no",
         "required": "no"
     },
     {
+        "required": "no",
         "checked": "no",
-        "required": "no",
-        "name": "Город",
-        "code": "city"
+        "code": "country",
+        "name": "Страна"
     },
     {
-        "required": "no",
-        "checked": "yes",
-        "name": "Пол пользователя",
-        "code": "gender"
-    },
-    {
-        "required": "no",
-        "checked": "yes",
-        "name": "Подпись",
-        "code": "signature"
-    },
-    {
-        "name": "Аватар",
-        "code": "avatar",
-        "required": "no",
-        "checked": "yes"
-    },
-    {
-        "name": "Номер телефона",
-        "code": "phone",
+        "code": "state",
+        "name": "Штат",
         "required": "no",
         "checked": "no"
     },
     {
-        "name": "Политика конфиденциальности",
-        "code": "policy",
+        "required": "no",
+        "checked": "no",
+        "code": "city",
+        "name": "Город"
+    },
+    {
+        "code": "gender",
+        "name": "Пол пользователя",
         "required": "no",
         "checked": "yes"
     },
     {
-        "name": "Пользовательское соглашение",
+        "name": "Подпись",
+        "code": "signature",
+        "checked": "yes",
+        "required": "no"
+    },
+    {
+        "code": "avatar",
+        "name": "Аватар",
+        "required": "no",
+        "checked": "yes"
+    },
+    {
+        "code": "phone",
+        "name": "Номер телефона",
+        "required": "no",
+        "checked": "no"
+    },
+    {
+        "checked": "yes",
+        "required": "no",
+        "name": "Политика конфиденциальности",
+        "code": "policy"
+    },
+    {
         "code": "agreement",
+        "name": "Пользовательское соглашение",
         "required": "no",
         "checked": "yes"
     },
     {
         "checked": "no",
         "required": "no",
-        "code": "options",
-        "name": "Опции пользователя"
+        "name": "Опции пользователя",
+        "code": "options"
     }
 ]
