@@ -1,93 +1,93 @@
 [
     {
-        "checked": "yes",
-        "code": "user",
         "name": "Логин",
-        "required": "yes"
+        "code": "user",
+        "required": "yes",
+        "checked": "yes"
     },
     {
         "name": "Email адрес",
-        "required": "yes",
+        "code": "email",
         "checked": "yes",
-        "code": "email"
+        "required": "yes"
     },
     {
-        "name": "Полное имя",
-        "required": "yes",
+        "code": "full_name",
         "checked": "yes",
-        "code": "full_name"
+        "required": "yes",
+        "name": "Полное имя"
     },
     {
-        "name": "Ссылка на персонажа (worldofwarcraft.blizzard.com)",
+        "code": "home_page",
         "required": "no",
         "checked": "yes",
-        "code": "home_page"
+        "name": "Ссылка на персонажа (worldofwarcraft.blizzard.com)"
     },
     {
+        "required": "no",
         "checked": "yes",
         "code": "birthday",
-        "name": "Дата рождения",
-        "required": "no"
+        "name": "Дата рождения"
     },
     {
-        "required": "no",
         "name": "BattleTag",
         "code": "icq",
+        "required": "no",
         "checked": "yes"
     },
     {
         "checked": "no",
+        "required": "no",
         "code": "jabber",
-        "name": "Jabber-идентификатор",
-        "required": "no"
+        "name": "Jabber-идентификатор"
     },
     {
-        "checked": "yes",
         "code": "skype",
-        "name": "Персонаж в игре (имя-сервер)",
-        "required": "no"
+        "required": "no",
+        "checked": "yes",
+        "name": "Персонаж в игре (имя-сервер)"
     },
     {
         "code": "yahoo",
-        "checked": "no",
         "required": "no",
+        "checked": "no",
         "name": "Yahoo-идентификатор"
     },
     {
-        "code": "telegram",
-        "checked": "yes",
+        "name": "Telegram",
         "required": "no",
-        "name": "Telegram"
+        "checked": "yes",
+        "code": "telegram"
     },
     {
-        "checked": "no",
         "code": "whatsapp",
-        "name": "WhatsApp",
+        "required": "no",
+        "checked": "no",
+        "name": "WhatsApp"
+    },
+    {
+        "name": "Viber",
+        "required": "no",
+        "checked": "no",
+        "code": "viber"
+    },
+    {
+        "name": "Discord",
+        "code": "discord",
+        "checked": "yes",
         "required": "no"
     },
     {
         "checked": "no",
-        "code": "viber",
-        "name": "Viber",
-        "required": "no"
-    },
-    {
-        "checked": "yes",
-        "code": "discord",
-        "name": "Discord",
-        "required": "no"
-    },
-    {
         "required": "no",
-        "name": "Instagram",
         "code": "instagram",
-        "checked": "no"
+        "name": "Instagram"
     },
     {
-        "required": "no",
         "name": "Facebook",
-        "code": "fb",
-        "checked": "no"
+        "checked": "no",
+        "required": "no",
+        "code": "fb"
     },
     {
         "name": "Страна",
@@ -96,16 +96,16 @@
         "code": "country"
     },
     {
-        "checked": "no",
-        "code": "state",
         "name": "Штат",
-        "required": "no"
-    },
-    {
-        "name": "Город",
         "required": "no",
         "checked": "no",
-        "code": "city"
+        "code": "state"
+    },
+    {
+        "code": "city",
+        "checked": "no",
+        "required": "no",
+        "name": "Город"
     },
     {
         "name": "Пол пользователя",
@@ -114,21 +114,21 @@
         "code": "gender"
     },
     {
-        "required": "no",
         "name": "Подпись",
         "code": "signature",
+        "required": "no",
         "checked": "yes"
     },
     {
-        "checked": "yes",
         "code": "avatar",
-        "name": "Аватар",
-        "required": "no"
+        "checked": "yes",
+        "required": "no",
+        "name": "Аватар"
     },
     {
         "code": "phone",
-        "checked": "no",
         "required": "no",
+        "checked": "no",
         "name": "Номер телефона"
     },
     {
@@ -138,15 +138,15 @@
         "code": "policy"
     },
     {
-        "checked": "yes",
         "code": "agreement",
-        "name": "Пользовательское соглашение",
-        "required": "no"
+        "required": "no",
+        "checked": "yes",
+        "name": "Пользовательское соглашение"
     },
     {
-        "checked": "no",
-        "code": "options",
         "name": "Опции пользователя",
-        "required": "no"
+        "required": "no",
+        "checked": "no",
+        "code": "options"
     }
 ]
